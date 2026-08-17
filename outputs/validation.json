@@ -1,0 +1,12 @@
+{
+  "vnindex_rows": 5250,
+  "vnindex_duplicate_dates": 62,
+  "vn30_constituents": 30,
+  "usdvnd_common_rows": 1488,
+  "usdvnd_corr": -0.19316722190052693,
+  "usdvnd_ols_beta": -1.564476065077415,
+  "usdvnd_ols_r2": 0.03731357561676729,
+  "market_total_return": 0.7245733895520994,
+  "market_cagr": 0.09743141011391776,
+  "market_max_drawdown": -0.40342934899939187
+}

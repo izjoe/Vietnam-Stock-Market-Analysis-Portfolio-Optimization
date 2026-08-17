@@ -1,0 +1,2 @@
+The original ARIMAX notebook references tong_cung_tien_theo_thang_clean.csv (M2 monthly).
+That file was not present in the uploaded Data set archive, so M2 is optional in this rebuild.
