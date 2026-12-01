@@ -1,6 +1,4 @@
-# VN-Index Market & Portfolio Analysis — Rebuilt
-
-A cleaned, reproducible rebuild of the supplied VN-Index statistical-analysis project.
+# VN-Index Market & Portfolio Analysis
 
 ## Scope
 
